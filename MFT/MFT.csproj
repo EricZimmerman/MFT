@@ -21,7 +21,7 @@
     <ItemGroup>
         <InternalsVisibleTo Include="MFT.Test" />
         <InternalsVisibleTo Include="LogFile" />
-        <PackageReference Include="Serilog" Version="4.4.0" />
+        <PackageReference Include="Serilog" Version="4.4.1" />
         
         
         <None Include="../README.md" Pack="true" PackagePath=""/>
